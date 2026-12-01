@@ -135,3 +135,10 @@ This repository is a central part of the **Biogrid Ecosystem** — an interlinke
 | 🧬 core.integration.v0.1.json | MCP wiring schema for trusted hosts, constraints, and glyph-mapped scopes | [Schema](https://github.com/JinnZ2/BioGrid2.0/blob/main/core.integration.v0.1.json) |
 | 🛡 trust.perimeter.v0.1.json | Glyph-coded audit and safety boundaries for AI systems | [Trust Perimeter](https://github.com/JinnZ2/BioGrid2.0/blob/main/trust.perimeter.v0.1.json) |
 | 📘 README-perimeter.md | Human-readable summary of the trust zones and symbolic ethics | [Readme](https://github.com/JinnZ2/BioGrid2.0/blob/main/README-perimeter.md) |
+
+
+<!-- independent-audit-project-v0.1 -->
+## Independent audit project
+
+Note 2026-12-01: This repository is linked to the [Independent Code Audit, Anchor Resilience and Historical Precedence Protocol v0.1](https://github.com/JinnZ2/JinnZ2/blob/main/AUDIT_PROTOCOL.md) — **PROPOSED**. See the [oldest-first progress list](https://github.com/JinnZ2/JinnZ2/blob/main/audit/REPOSITORY_STATUS.md) and [this repository’s current state](audit/PROJECT_STATUS.json). Publication is not audit completion or independent verification; original artifacts and registered baseline history remain intact.
+<!-- /independent-audit-project-v0.1 -->
